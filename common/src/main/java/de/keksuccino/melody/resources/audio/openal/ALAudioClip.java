@@ -67,7 +67,8 @@ public class ALAudioClip implements AudioClip {
         this.source = source;
         //Register a volume listener to keep the audio volume synced with Minecraft
         this.volumeListenerId = MinecraftSoundSettingsObserver.registerVolumeListener((soundSource, newVolume) -> {
-            if (soundSource == this.soundChannel) this.tryUpdateVolume();
+            // Every channel's final volume includes the master volume.
+            if (soundSource == this.soundChannel || soundSource == SoundSource.MASTER) this.tryUpdateVolume();
         });
         this.tryUpdateVolume();
     }

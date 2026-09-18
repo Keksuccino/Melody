@@ -1,5 +1,6 @@
 package de.keksuccino.melody.resources.audio.openal;
 
+import com.mojang.blaze3d.audio.DeviceList;
 import com.mojang.blaze3d.audio.Library;
 import de.keksuccino.melody.mixin.mixins.common.client.AccessorMixinSoundEngine;
 import de.keksuccino.melody.mixin.mixins.common.client.AccessorMixinSoundManager;
@@ -20,7 +21,7 @@ public class ALUtils {
     private static final Logger LOGGER = LogManager.getLogger();
 
     /**
-     * OpenAL gets initialized in {@link Library#init(String, boolean)}, which gets called when (re-)loading the {@link SoundEngine},
+     * OpenAL gets initialized in {@link Library#init(String, DeviceList, boolean)}, which gets called when (re-)loading the {@link SoundEngine},
      * so this method checks for {@link AccessorMixinSoundEngine#getLoadedMelody()}, to see if the {@link SoundEngine} is loaded.
      */
     public static boolean isOpenAlReady() {
