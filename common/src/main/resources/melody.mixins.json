@@ -6,7 +6,10 @@
     "client.AccessorMixinKeyMapping",
     "client.AccessorMixinSoundEngine",
     "client.AccessorMixinSoundManager",
-    "client.MixinSoundEngine"
+    "client.MixinInputConstants",
+    "client.MixinRenderSystem",
+    "client.MixinSoundEngine",
+    "client.MixinWindow"
   ],
   "mixins": [
   ],

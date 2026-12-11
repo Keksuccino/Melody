@@ -3,12 +3,14 @@
 /.idea/
 /build/
 /run_client/
+/run_client_*/
 /run_server/
 /common/.gradle/
 /common/build/
 /fabric/.gradle/
 /fabric/build/
 /fabric/run_client/
+/fabric/run_client_*/
 /fabric/run_server/
 /neoforge/.gradle/
 /neoforge/build/
